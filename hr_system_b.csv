@@ -1,0 +1,511 @@
+EmpID,FirstName,LastName,Age,Dept_Region,Status,DateJoined,Salary,Email,Phone,PerfRating,IsRemote
+EMP1510,Bob,Smith,40.0,Admin-Illinois,active,2024-11-11,97648.84,bob.smith@example.com,-1314675360,Good,False
+EMP1511,Grace,Johnson,25.0,Admin-New York,active,2021-12-02,78643.43,grace.johnson@example.com,-2751562778,Good,True
+EMP1512,Heidi,Davis,30.0,HR-Nevada,active,2024-05-14,55656.8,heidi.davis@example.com,-6304483607,Good,True
+EMP1513,Charlie,Miller,35.0,DevOps-Texas,active,2022-07-14,69146.95,charlie.miller@example.com,-5456676639,Excellent,False
+EMP1514,Charlie,Johnson,,Admin-Florida,active,2020-09-22,93013.58,charlie.johnson@example.com,-4735047638,Average,True
+EMP1515,Grace,Williams,40.0,Finance-Florida,active,2020-03-18,87364.78,grace.williams@example.com,-2831995297,Good,False
+EMP1516,Alice,Garcia,35.0,Sales-New York,active,2023-10-17,50288.67,alice.garcia@example.com,-61558107,Excellent,False
+EMP1517,David,Miller,35.0,HR-New York,active,2022-02-24,85233.55,david.miller@example.com,-3583286341,Good,True
+EMP1518,Bob,Garcia,25.0,HR-California,inactive,2024-01-30,86420.19,bob.garcia@example.com,-5563830007,Good,False
+EMP1519,Grace,Johnson,30.0,HR-Florida,inactive,2024-03-16,63189.82,grace.johnson@example.com,-1867024402,Excellent,False
+EMP1520,Grace,Garcia,25.0,Admin-New York,pending,2020-09-25,64783.32,grace.garcia@example.com,-3041662410,Average,False
+EMP1521,Charlie,Davis,25.0,HR-Nevada,pending,2024-06-10,52615.44,charlie.davis@example.com,-1860089218,Average,False
+EMP1522,Eva,Miller,,Sales-Texas,pending,2020-04-08,96337.89,eva.miller@example.com,-6394568043,Poor,False
+EMP1523,Alice,Davis,25.0,DevOps-Texas,inactive,2022-06-28,76617.76,alice.davis@example.com,-7314976460,Excellent,True
+EMP1524,Heidi,Johnson,30.0,Admin-Nevada,pending,2023-07-14,50651.32,heidi.johnson@example.com,-3684748835,Poor,False
+EMP1525,Bob,Davis,,HR-Illinois,pending,2023-12-06,59601.45,bob.davis@example.com,-765817389,Poor,False
+EMP1526,Bob,Williams,,DevOps-Illinois,active,2021-08-01,57980.88,bob.williams@example.com,-6375791451,Poor,False
+EMP1527,David,Johnson,,Admin-California,pending,2021-02-17,75054.53,david.johnson@example.com,-1182379311,Average,False
+EMP1528,Charlie,Johnson,25.0,Sales-Florida,active,2023-11-10,115318.7,charlie.johnson@example.com,-6978930745,Excellent,False
+EMP1529,Alice,Johnson,25.0,DevOps-Texas,active,2024-09-06,90190.69,alice.johnson@example.com,-4520599603,Poor,True
+EMP1530,Bob,Smith,,Cloud Tech-Nevada,pending,2020-07-26,113334.56,bob.smith@example.com,-3878753576,Excellent,False
+EMP1531,Heidi,Garcia,35.0,HR-Florida,active,2020-07-23,106922.49,heidi.garcia@example.com,-8811616201,Excellent,True
+EMP1532,Eva,Smith,35.0,DevOps-California,inactive,2024-02-21,58113.07,eva.smith@example.com,-8123710671,Average,True
+EMP1533,Alice,Smith,25.0,Admin-Nevada,pending,2020-12-15,73006.26,alice.smith@example.com,-8728660415,Poor,True
+EMP1534,Eva,Williams,25.0,HR-California,active,2020-08-21,78054.43,eva.williams@example.com,-4485959223,Poor,True
+EMP1535,Eva,Miller,40.0,DevOps-Florida,inactive,2023-08-21,112028.67,eva.miller@example.com,-8395894772,Excellent,False
+EMP1536,Charlie,Garcia,25.0,Admin-Texas,inactive,2023-04-24,83787.24,charlie.garcia@example.com,-5228705621,Good,True
+EMP1537,Heidi,Davis,30.0,Sales-Florida,inactive,2023-06-06,52017.14,heidi.davis@example.com,-7104331874,Average,True
+EMP1538,Charlie,Jones,40.0,Finance-Texas,inactive,2022-06-21,53218.06,charlie.jones@example.com,-1097921582,Average,False
+EMP1539,Frank,Johnson,25.0,DevOps-Nevada,pending,2024-04-20,102053.67,frank.johnson@example.com,-5034469458,Average,False
+EMP1540,David,Davis,35.0,Sales-Illinois,pending,2023-12-05,93276.73,david.davis@example.com,-6488319212,Average,False
+EMP1541,David,Johnson,40.0,HR-Nevada,pending,2023-08-06,76941.36,david.johnson@example.com,-4249128964,Poor,True
+EMP1542,Alice,Williams,25.0,DevOps-New York,pending,2024-10-04,82850.23,alice.williams@example.com,-9994973202,Poor,False
+EMP1543,Charlie,Johnson,25.0,Finance-California,active,2021-11-08,117910.15,charlie.johnson@example.com,-3192227050,Good,False
+EMP1544,David,Smith,,DevOps-Florida,inactive,2024-07-31,66450.0,david.smith@example.com,-287675480,Average,True
+EMP1545,Heidi,Garcia,25.0,Finance-Florida,inactive,2020-08-31,118646.95,heidi.garcia@example.com,-3866675484,Average,False
+EMP1546,Alice,Jones,25.0,Finance-Florida,active,2023-02-15,88436.92,alice.jones@example.com,-8193242686,Excellent,False
+EMP1547,Eva,Brown,,Sales-New York,pending,2023-10-07,81934.55,eva.brown@example.com,-7418652056,Poor,False
+EMP1548,Alice,Johnson,30.0,Finance-California,pending,2024-04-20,93383.06,alice.johnson@example.com,-5639836519,Average,False
+EMP1549,Frank,Davis,40.0,Cloud Tech-Texas,pending,2021-03-30,50153.79,frank.davis@example.com,-3758309450,Good,True
+EMP1550,Eva,Smith,,Sales-California,pending,2020-08-05,53204.47,eva.smith@example.com,-5480940475,Good,False
+EMP1551,Charlie,Brown,40.0,Cloud Tech-California,pending,2021-02-05,63128.04,charlie.brown@example.com,-440907976,Poor,False
+EMP1552,Grace,Jones,30.0,Finance-New York,pending,2021-11-23,57543.6,grace.jones@example.com,-2781050921,Good,True
+EMP1553,Bob,Brown,40.0,Finance-Nevada,pending,2022-10-29,59424.52,bob.brown@example.com,-2161070517,Good,False
+EMP1554,Alice,Smith,,Finance-Illinois,inactive,2022-11-07,104675.7,alice.smith@example.com,-4390552957,Poor,True
+EMP1555,Charlie,Garcia,30.0,Cloud Tech-Florida,pending,2023-05-14,92431.25,charlie.garcia@example.com,-660138240,Average,False
+EMP1556,Grace,Garcia,40.0,Sales-Nevada,active,2021-07-14,77850.9,grace.garcia@example.com,-2704938619,Average,True
+EMP1557,Eva,Miller,40.0,Admin-New York,inactive,2023-05-18,99001.0,eva.miller@example.com,-4485157918,Good,True
+EMP1558,Eva,Garcia,,HR-Nevada,pending,2023-02-07,94280.83,eva.garcia@example.com,-7111212589,Good,True
+EMP1559,Eva,Miller,35.0,DevOps-New York,pending,2023-08-24,118262.56,eva.miller@example.com,-2035713431,Average,True
+EMP1560,Frank,Brown,25.0,HR-Illinois,inactive,2023-04-08,89944.67,frank.brown@example.com,-4064242955,Poor,False
+EMP1561,Grace,Williams,,HR-Florida,active,2022-12-06,57452.93,grace.williams@example.com,-3343244740,Good,True
+EMP1562,Alice,Davis,25.0,Admin-California,active,2021-08-09,97837.32,alice.davis@example.com,-7595587208,Excellent,False
+EMP1563,Alice,Davis,35.0,Admin-Illinois,active,2022-01-04,106981.84,alice.davis@example.com,-6289365434,Poor,True
+EMP1564,David,Brown,,Finance-New York,pending,2024-05-25,105778.36,david.brown@example.com,-8841834373,Good,True
+EMP1565,Alice,Johnson,40.0,Finance-Florida,pending,2021-10-02,117608.32,alice.johnson@example.com,-182727954,Good,True
+EMP1566,Eva,Johnson,30.0,Sales-Florida,active,2023-07-21,99324.03,eva.johnson@example.com,-9690515025,Excellent,False
+EMP1567,David,Garcia,30.0,HR-Florida,active,2023-10-30,55212.83,david.garcia@example.com,-7551254277,Excellent,True
+EMP1568,Bob,Davis,40.0,Cloud Tech-Florida,inactive,2023-02-13,68496.77,bob.davis@example.com,-2079799666,Average,False
+EMP1569,Eva,Davis,25.0,HR-Florida,pending,2020-11-13,52795.84,eva.davis@example.com,-3459576402,Poor,False
+EMP1570,Alice,Miller,,DevOps-California,inactive,2024-06-05,90087.39,alice.miller@example.com,-8166496901,Poor,False
+EMP1571,Frank,Williams,,Admin-New York,pending,2020-05-19,105038.08,frank.williams@example.com,-8249839224,Average,False
+EMP1572,Grace,Smith,25.0,HR-New York,active,2023-09-20,73231.85,grace.smith@example.com,-142576269,Poor,False
+EMP1573,David,Johnson,,Sales-Florida,pending,2024-08-13,102649.36,david.johnson@example.com,-2324412335,Poor,False
+EMP1574,Bob,Davis,35.0,Finance-New York,pending,2023-06-10,114302.51,bob.davis@example.com,-1328507250,Poor,False
+EMP1575,Alice,Miller,35.0,Finance-Texas,inactive,2021-06-09,87816.61,alice.miller@example.com,-7863767315,Poor,False
+EMP1576,Frank,Jones,,Sales-Florida,inactive,2020-03-30,70750.38,frank.jones@example.com,-2526546967,Poor,False
+EMP1577,Frank,Miller,,Cloud Tech-Texas,active,2024-05-02,,frank.miller@example.com,-1579039234,Excellent,True
+EMP1578,Bob,Johnson,30.0,DevOps-Nevada,active,2024-11-06,97978.36,bob.johnson@example.com,-5580996131,Poor,True
+EMP1579,David,Johnson,,DevOps-Nevada,inactive,2023-08-17,107172.8,david.johnson@example.com,-7303461561,Excellent,True
+EMP1580,Charlie,Miller,25.0,Finance-Nevada,inactive,2020-03-18,56126.46,charlie.miller@example.com,-6244670461,Poor,True
+EMP1581,Eva,Smith,,Cloud Tech-Illinois,active,2021-06-13,78534.29,eva.smith@example.com,-2681715159,Average,True
+EMP1582,Grace,Brown,40.0,HR-Texas,inactive,2023-10-10,,grace.brown@example.com,-2529867075,Good,False
+EMP1583,Bob,Johnson,,Cloud Tech-Nevada,active,2022-01-02,114963.34,bob.johnson@example.com,-6046419784,Excellent,False
+EMP1584,Eva,Miller,,Cloud Tech-California,inactive,2022-02-20,77657.93,eva.miller@example.com,-7585126860,Poor,False
+EMP1585,Heidi,Davis,30.0,Sales-New York,active,2024-03-09,77369.48,heidi.davis@example.com,-2059438975,Average,False
+EMP1586,Eva,Miller,30.0,HR-Nevada,pending,2023-08-19,76119.14,eva.miller@example.com,-740177508,Good,False
+EMP1587,Charlie,Williams,25.0,Cloud Tech-Texas,pending,2023-05-06,77585.72,charlie.williams@example.com,-5465408423,Excellent,False
+EMP1588,Bob,Brown,35.0,Admin-Nevada,pending,2024-01-26,74069.62,bob.brown@example.com,-5607540914,Good,False
+EMP1589,Charlie,Jones,30.0,Admin-New York,pending,2024-09-05,67691.92,charlie.jones@example.com,-863218121,Average,True
+EMP1590,Alice,Smith,,Finance-Nevada,pending,2020-05-29,70345.69,alice.smith@example.com,-7645793896,Excellent,True
+EMP1591,Bob,Garcia,30.0,DevOps-Illinois,inactive,2021-11-08,74999.69,bob.garcia@example.com,-155029167,Good,True
+EMP1592,David,Jones,25.0,HR-Illinois,active,2021-01-31,72245.02,david.jones@example.com,-1546602415,Poor,True
+EMP1593,Eva,Brown,,Admin-Illinois,pending,2022-01-16,106538.98,eva.brown@example.com,-1394498829,Excellent,False
+EMP1594,Charlie,Brown,25.0,HR-New York,active,2023-12-29,101787.14,charlie.brown@example.com,-5973642479,Good,False
+EMP1595,Frank,Brown,30.0,DevOps-Nevada,inactive,2024-12-02,83596.78,frank.brown@example.com,-9624406305,Average,False
+EMP1596,Eva,Jones,40.0,Sales-Texas,active,2023-08-15,92463.94,eva.jones@example.com,-2447951329,Average,True
+EMP1597,Charlie,Davis,,Admin-California,pending,2024-12-20,93863.32,charlie.davis@example.com,-5319497968,Excellent,False
+EMP1598,Alice,Brown,,DevOps-Texas,pending,2023-03-31,78359.41,alice.brown@example.com,-5867805554,Good,False
+EMP1599,Alice,Miller,,HR-Illinois,pending,2022-08-24,95773.57,alice.miller@example.com,-7277382645,Excellent,False
+EMP1600,Grace,Jones,30.0,Sales-Nevada,inactive,2020-10-01,82529.08,grace.jones@example.com,-917851384,Excellent,True
+EMP1601,Grace,Garcia,35.0,Sales-Texas,pending,2021-05-04,109358.73,grace.garcia@example.com,-4457702991,Good,False
+EMP1602,Charlie,Brown,,Admin-Florida,active,2021-01-01,89645.01,charlie.brown@example.com,-9596604872,Good,True
+EMP1603,Charlie,Miller,40.0,HR-Texas,active,2024-04-08,84134.95,charlie.miller@example.com,-6826911632,Poor,True
+EMP1604,Frank,Davis,30.0,Cloud Tech-Nevada,active,2022-11-26,113540.83,frank.davis@example.com,-1942268652,Good,True
+EMP1605,Heidi,Williams,40.0,Cloud Tech-Texas,pending,2021-10-25,57225.75,heidi.williams@example.com,-6945515887,Average,True
+EMP1606,Eva,Davis,35.0,Sales-Illinois,pending,2020-12-22,76366.17,eva.davis@example.com,-6367747225,Excellent,False
+EMP1607,Bob,Garcia,,HR-Florida,active,2022-11-23,78408.95,bob.garcia@example.com,-4085721695,Excellent,True
+EMP1608,Frank,Brown,40.0,Finance-Illinois,active,2022-10-24,111742.4,frank.brown@example.com,-6630932997,Average,True
+EMP1609,David,Garcia,25.0,Sales-Nevada,inactive,2021-03-09,60516.83,david.garcia@example.com,-1996059328,Good,False
+EMP1610,Bob,Jones,30.0,Finance-California,pending,2020-08-20,83706.17,bob.jones@example.com,-7150968831,Average,False
+EMP1611,David,Johnson,,Admin-Nevada,inactive,2020-02-15,67056.92,david.johnson@example.com,-7532735240,Average,True
+EMP1612,Charlie,Brown,30.0,DevOps-Illinois,active,2024-12-29,90058.85,charlie.brown@example.com,-397739731,Poor,False
+EMP1613,Eva,Johnson,30.0,Sales-Florida,pending,2023-02-28,94633.59,eva.johnson@example.com,-7819523709,Average,True
+EMP1614,Eva,Miller,25.0,Admin-Florida,pending,2022-08-23,110711.17,eva.miller@example.com,-687616480,Excellent,True
+EMP1615,Grace,Williams,,Admin-Illinois,active,2023-06-30,96175.41,grace.williams@example.com,-9807704604,Average,True
+EMP1616,Frank,Smith,40.0,Sales-Illinois,active,2021-04-15,76474.79,frank.smith@example.com,-6876112490,Excellent,True
+EMP1617,Alice,Garcia,30.0,Sales-Illinois,pending,2022-05-09,107855.99,alice.garcia@example.com,-2565237340,Excellent,False
+EMP1618,Charlie,Davis,40.0,Sales-Illinois,active,2024-12-02,104870.78,charlie.davis@example.com,-5177345474,Excellent,True
+EMP1619,Bob,Williams,25.0,Finance-Nevada,active,2023-05-20,,bob.williams@example.com,-7494902283,Good,False
+EMP1620,Grace,Brown,,Finance-California,active,2023-11-29,87087.16,grace.brown@example.com,-359544293,Poor,False
+EMP1621,Heidi,Johnson,40.0,HR-Illinois,pending,2024-04-08,108603.34,heidi.johnson@example.com,-7742229463,Excellent,False
+EMP1622,Grace,Davis,30.0,HR-Florida,active,2024-10-25,55867.23,grace.davis@example.com,-3039429044,Excellent,False
+EMP1623,Grace,Johnson,35.0,Admin-Texas,pending,2024-03-02,105259.57,grace.johnson@example.com,-8867925297,Good,True
+EMP1624,Bob,Jones,,Cloud Tech-Florida,pending,2021-02-24,98143.67,bob.jones@example.com,-5856728726,Excellent,False
+EMP1625,Frank,Johnson,25.0,Admin-Florida,pending,2023-04-13,67754.29,frank.johnson@example.com,-6015343323,Average,True
+EMP1626,Grace,Jones,,HR-Illinois,inactive,2023-10-25,77821.79,grace.jones@example.com,-9135779082,Average,False
+EMP1627,Heidi,Miller,30.0,HR-Illinois,pending,2022-09-17,67764.44,heidi.miller@example.com,-3506158147,Poor,False
+EMP1628,Frank,Davis,40.0,DevOps-New York,pending,2020-08-31,102346.99,frank.davis@example.com,-8810798333,Excellent,True
+EMP1629,Charlie,Davis,25.0,Admin-Illinois,inactive,2024-05-28,73690.65,charlie.davis@example.com,-2337209483,Good,True
+EMP1630,Alice,Smith,30.0,Finance-Nevada,active,2024-07-05,56376.2,alice.smith@example.com,-1312840332,Average,True
+EMP1631,Grace,Brown,25.0,Cloud Tech-California,active,2022-01-29,55602.78,grace.brown@example.com,-9977180512,Good,False
+EMP1632,Grace,Jones,40.0,Sales-Nevada,pending,2021-08-09,99812.41,grace.jones@example.com,-7171731892,Good,False
+EMP1633,Charlie,Smith,40.0,Finance-Texas,active,2024-10-07,95981.9,charlie.smith@example.com,-9749096172,Average,True
+EMP1634,Eva,Johnson,30.0,Cloud Tech-Illinois,pending,2022-11-22,98891.48,eva.johnson@example.com,-9970469471,Good,True
+EMP1635,Alice,Johnson,35.0,Admin-Nevada,active,2020-11-18,56079.0,alice.johnson@example.com,-5878444834,Average,True
+EMP1636,Grace,Smith,35.0,DevOps-Florida,inactive,2023-04-15,,grace.smith@example.com,-4884712704,Good,True
+EMP1637,Bob,Davis,25.0,Sales-California,pending,2024-08-26,89137.97,bob.davis@example.com,-8772216416,Average,False
+EMP1638,Frank,Johnson,35.0,Admin-Illinois,active,2022-07-20,115079.97,frank.johnson@example.com,-5823133483,Excellent,True
+EMP1639,Eva,Garcia,30.0,Finance-Illinois,active,2023-02-18,55067.02,eva.garcia@example.com,-5871493924,Poor,True
+EMP1640,Bob,Miller,,HR-Illinois,pending,2021-05-27,98593.43,bob.miller@example.com,-2362292586,Average,True
+EMP1641,Heidi,Miller,30.0,HR-Florida,pending,2022-08-01,112756.67,heidi.miller@example.com,-9643474523,Average,True
+EMP1642,Heidi,Garcia,25.0,HR-Texas,inactive,2023-07-21,105205.92,heidi.garcia@example.com,-5557469659,Poor,False
+EMP1643,David,Smith,35.0,Finance-California,pending,2023-01-02,50680.62,david.smith@example.com,-6065274032,Average,True
+EMP1644,David,Garcia,35.0,Cloud Tech-Florida,pending,2024-03-13,107475.23,david.garcia@example.com,-4450566587,Average,False
+EMP1645,Charlie,Jones,40.0,HR-California,active,2023-03-20,68835.3,charlie.jones@example.com,-3398741131,Good,True
+EMP1646,David,Jones,40.0,DevOps-New York,active,2024-02-15,66943.96,david.jones@example.com,-5797067348,Poor,True
+EMP1647,David,Smith,30.0,Admin-Illinois,inactive,2020-11-15,104525.69,david.smith@example.com,-9601054856,Excellent,False
+EMP1648,Bob,Garcia,40.0,Sales-Texas,pending,2020-03-27,109360.74,bob.garcia@example.com,-4172156228,Average,True
+EMP1649,Frank,Jones,40.0,Sales-California,inactive,2021-01-09,118907.63,frank.jones@example.com,-4938173597,Poor,False
+EMP1650,Eva,Davis,40.0,Admin-Illinois,active,2020-04-20,86801.48,eva.davis@example.com,-4884021556,Good,False
+EMP1651,Alice,Garcia,,HR-Florida,pending,2024-05-08,62236.03,alice.garcia@example.com,-3257375533,Excellent,True
+EMP1652,Heidi,Davis,35.0,DevOps-Texas,active,2023-10-12,64752.67,heidi.davis@example.com,-4902166669,Poor,False
+EMP1653,Frank,Jones,35.0,Sales-California,active,2023-01-28,68399.43,frank.jones@example.com,-8085096084,Excellent,False
+EMP1654,Frank,Miller,35.0,Admin-Florida,inactive,2021-03-07,79336.51,frank.miller@example.com,-8749511917,Excellent,False
+EMP1655,Frank,Jones,40.0,HR-Florida,active,2023-03-16,59179.74,frank.jones@example.com,-1828197930,Excellent,False
+EMP1656,David,Davis,25.0,DevOps-California,active,2023-02-11,80255.31,david.davis@example.com,-6477251294,Average,False
+EMP1657,Charlie,Williams,30.0,Finance-Texas,active,2022-05-13,84971.85,charlie.williams@example.com,-7860694095,Average,False
+EMP1658,Frank,Brown,40.0,HR-California,pending,2024-10-24,89748.42,frank.brown@example.com,-35624394,Good,False
+EMP1659,Charlie,Johnson,25.0,Admin-California,inactive,2024-09-14,94090.35,charlie.johnson@example.com,-8739592322,Good,False
+EMP1660,Frank,Garcia,35.0,HR-California,pending,2023-02-15,115229.12,frank.garcia@example.com,-4210890284,Poor,True
+EMP1661,Alice,Williams,40.0,Cloud Tech-California,pending,2023-05-25,63927.07,alice.williams@example.com,-1553334263,Good,True
+EMP1662,Charlie,Jones,35.0,HR-California,pending,2022-11-11,84124.56,charlie.jones@example.com,-3350271606,Excellent,False
+EMP1663,Bob,Miller,40.0,Sales-California,inactive,2023-07-17,116961.61,bob.miller@example.com,-3607763368,Excellent,True
+EMP1664,Frank,Smith,40.0,DevOps-Illinois,pending,2022-04-08,109423.05,frank.smith@example.com,-1128981230,Average,False
+EMP1665,Charlie,Jones,35.0,Admin-California,inactive,2023-08-30,70394.94,charlie.jones@example.com,-7955633184,Excellent,False
+EMP1666,Grace,Miller,35.0,Finance-California,pending,2023-04-17,86465.5,grace.miller@example.com,-7481700665,Poor,True
+EMP1667,Charlie,Brown,30.0,Cloud Tech-New York,pending,2021-04-25,96341.58,charlie.brown@example.com,-1554164315,Excellent,False
+EMP1668,Bob,Jones,30.0,Admin-Florida,active,2020-07-14,54465.47,bob.jones@example.com,-7045023289,Excellent,False
+EMP1669,Alice,Davis,25.0,Finance-Illinois,active,2020-07-31,68371.66,alice.davis@example.com,-2822700933,Poor,False
+EMP1670,Grace,Smith,35.0,Admin-New York,pending,2021-08-04,81021.23,grace.smith@example.com,-5962622821,Good,False
+EMP1671,Charlie,Miller,25.0,Cloud Tech-Nevada,inactive,2024-10-28,114069.07,charlie.miller@example.com,-5120734653,Good,True
+EMP1672,Heidi,Miller,,HR-Illinois,inactive,2020-10-03,117867.96,heidi.miller@example.com,-9500507025,Poor,False
+EMP1673,Charlie,Miller,,Sales-Florida,pending,2024-03-13,94509.58,charlie.miller@example.com,-869822104,Average,False
+EMP1674,Eva,Brown,35.0,Finance-Illinois,active,2024-07-06,56268.78,eva.brown@example.com,-3161177686,Excellent,False
+EMP1675,Grace,Jones,35.0,Admin-California,active,2020-01-01,86632.14,grace.jones@example.com,-2904774257,Poor,True
+EMP1676,Charlie,Brown,35.0,HR-Florida,pending,2020-01-18,98143.9,charlie.brown@example.com,-5917793237,Excellent,False
+EMP1677,Heidi,Garcia,35.0,Cloud Tech-Florida,inactive,2023-05-07,,heidi.garcia@example.com,-2231164912,Average,True
+EMP1678,Frank,Johnson,30.0,Finance-Illinois,inactive,2022-03-19,67492.73,frank.johnson@example.com,-3424579888,Excellent,True
+EMP1679,Grace,Johnson,40.0,Admin-California,active,2022-05-14,93772.61,grace.johnson@example.com,-4256529059,Poor,False
+EMP1680,Eva,Garcia,35.0,DevOps-Nevada,pending,2024-07-14,68817.54,eva.garcia@example.com,-3202032649,Excellent,False
+EMP1681,Bob,Jones,30.0,Admin-California,active,2023-07-28,81874.01,bob.jones@example.com,-9775396736,Good,True
+EMP1682,Heidi,Davis,30.0,HR-Texas,active,2020-04-11,117880.14,heidi.davis@example.com,-9487148551,Average,False
+EMP1683,Bob,Brown,35.0,HR-New York,pending,2022-06-16,100897.49,bob.brown@example.com,-4578715840,Average,True
+EMP1684,Charlie,Smith,25.0,Finance-New York,inactive,2022-05-10,71810.37,charlie.smith@example.com,-5608213710,Average,True
+EMP1685,Frank,Miller,40.0,DevOps-Texas,inactive,2020-06-13,109048.24,frank.miller@example.com,-8425476817,Poor,False
+EMP1686,Alice,Miller,35.0,Finance-Texas,pending,2022-08-20,62712.26,alice.miller@example.com,-2683230357,Average,False
+EMP1687,Eva,Jones,40.0,Cloud Tech-Texas,pending,2021-05-24,76935.85,eva.jones@example.com,-9298808582,Good,True
+EMP1688,David,Davis,25.0,Admin-Florida,pending,2024-04-27,56577.22,david.davis@example.com,-8252129327,Poor,True
+EMP1689,David,Johnson,40.0,Finance-Nevada,inactive,2021-10-23,61102.8,david.johnson@example.com,-9634064685,Good,True
+EMP1690,Bob,Johnson,35.0,Finance-Nevada,inactive,2021-02-10,75229.87,bob.johnson@example.com,-7752401483,Excellent,True
+EMP1691,David,Miller,25.0,Admin-Nevada,inactive,2021-10-26,51054.74,david.miller@example.com,-3991062271,Excellent,False
+EMP1692,Bob,Jones,40.0,Admin-Texas,active,2023-04-05,104843.27,bob.jones@example.com,-3626693350,Excellent,False
+EMP1693,Charlie,Brown,35.0,Cloud Tech-New York,active,2022-10-20,56398.11,charlie.brown@example.com,-3426192371,Excellent,False
+EMP1694,Alice,Johnson,25.0,HR-Nevada,active,2023-12-07,87544.73,alice.johnson@example.com,-4501848196,Good,False
+EMP1695,Heidi,Brown,30.0,HR-Illinois,pending,2024-03-29,74312.24,heidi.brown@example.com,-3741897214,Poor,False
+EMP1696,David,Davis,25.0,DevOps-Florida,inactive,2024-01-23,59431.25,david.davis@example.com,-4064176926,Poor,True
+EMP1697,Heidi,Johnson,40.0,Sales-California,pending,2023-11-28,84306.44,heidi.johnson@example.com,-4381199536,Average,False
+EMP1698,Frank,Johnson,35.0,DevOps-Florida,inactive,2024-11-11,108194.47,frank.johnson@example.com,-6601444855,Good,False
+EMP1699,Charlie,Williams,25.0,Sales-New York,inactive,2021-08-28,107359.3,charlie.williams@example.com,-4510173972,Excellent,False
+EMP1700,Heidi,Johnson,25.0,DevOps-Illinois,inactive,2024-02-11,,heidi.johnson@example.com,-9641789968,Good,False
+EMP1701,Frank,Garcia,,Admin-California,pending,2020-05-09,96080.26,frank.garcia@example.com,-8609191910,Average,False
+EMP1702,Grace,Smith,30.0,Sales-Nevada,inactive,2024-04-17,88602.75,grace.smith@example.com,-3599660576,Average,True
+EMP1703,Frank,Garcia,40.0,DevOps-California,active,2020-07-16,86624.04,frank.garcia@example.com,-9806603919,Good,True
+EMP1704,Charlie,Jones,30.0,Cloud Tech-New York,active,2022-09-21,63413.16,charlie.jones@example.com,-5146074554,Good,True
+EMP1705,Grace,Jones,40.0,Sales-Illinois,pending,2023-04-23,67915.7,grace.jones@example.com,-3470574237,Good,False
+EMP1706,Bob,Brown,25.0,Admin-Nevada,inactive,2024-12-27,108245.44,bob.brown@example.com,-8565271558,Poor,True
+EMP1707,Alice,Garcia,35.0,Sales-Nevada,inactive,2024-08-10,75834.81,alice.garcia@example.com,-8354116596,Excellent,True
+EMP1708,Eva,Garcia,,Cloud Tech-Nevada,active,2024-09-04,71273.32,eva.garcia@example.com,-2634755751,Good,False
+EMP1709,Bob,Garcia,25.0,DevOps-New York,pending,2022-02-28,63262.23,bob.garcia@example.com,-2501394883,Good,False
+EMP1710,David,Davis,,DevOps-New York,pending,2024-03-14,89069.91,david.davis@example.com,-8826913118,Good,False
+EMP1711,Frank,Johnson,40.0,DevOps-Nevada,inactive,2024-12-13,57287.17,frank.johnson@example.com,-6425856260,Average,True
+EMP1712,Grace,Smith,,HR-Nevada,active,2022-12-29,119890.35,grace.smith@example.com,-4991537037,Average,True
+EMP1713,Frank,Brown,35.0,Sales-California,inactive,2022-04-24,103492.91,frank.brown@example.com,-2407333372,Poor,False
+EMP1714,Frank,Garcia,,Admin-Illinois,pending,2021-03-14,76254.42,frank.garcia@example.com,-2043097767,Excellent,False
+EMP1715,Eva,Garcia,35.0,Finance-Florida,inactive,2020-01-01,100841.93,eva.garcia@example.com,-8936289695,Poor,True
+EMP1716,Alice,Williams,,Admin-California,active,2021-09-07,118907.61,alice.williams@example.com,-4546553584,Excellent,True
+EMP1717,Frank,Brown,25.0,DevOps-California,pending,2022-11-13,88942.62,frank.brown@example.com,-1253892186,Average,False
+EMP1718,Charlie,Garcia,25.0,Cloud Tech-Florida,inactive,2020-11-15,59688.57,charlie.garcia@example.com,-8519358373,Average,False
+EMP1719,David,Brown,30.0,HR-California,active,2023-03-14,77985.88,david.brown@example.com,-9079779611,Average,True
+EMP1720,Bob,Johnson,35.0,Finance-New York,inactive,2024-08-18,112931.69,bob.johnson@example.com,-878057214,Poor,False
+EMP1721,Bob,Williams,,DevOps-California,active,2024-02-05,106583.88,bob.williams@example.com,-1494097625,Good,True
+EMP1722,Alice,Brown,35.0,HR-Florida,inactive,2024-11-12,58437.84,alice.brown@example.com,-3748453985,Good,True
+EMP1723,Alice,Smith,40.0,Cloud Tech-California,pending,2020-03-25,72352.16,alice.smith@example.com,-2895090590,Average,True
+EMP1724,Frank,Smith,,DevOps-New York,active,2020-04-13,97154.47,frank.smith@example.com,-1918623391,Good,True
+EMP1725,Heidi,Jones,,Sales-Illinois,active,2021-03-30,80235.5,heidi.jones@example.com,-2071511695,Good,False
+EMP1726,Charlie,Williams,30.0,HR-Texas,inactive,2023-03-16,102172.05,charlie.williams@example.com,-6672521451,Poor,False
+EMP1727,Eva,Williams,25.0,Finance-Illinois,inactive,2024-05-03,98850.94,eva.williams@example.com,-6471246334,Excellent,True
+EMP1728,Heidi,Jones,,Admin-Florida,inactive,2023-08-28,89993.15,heidi.jones@example.com,-1571840907,Average,True
+EMP1729,David,Brown,30.0,Cloud Tech-California,inactive,2021-10-24,97931.66,david.brown@example.com,-512080055,Average,True
+EMP1730,Bob,Williams,40.0,Finance-California,inactive,2021-01-25,72451.69,bob.williams@example.com,-4099512396,Poor,True
+EMP1731,Alice,Smith,35.0,Admin-California,pending,2024-08-09,119311.14,alice.smith@example.com,-2835129591,Poor,True
+EMP1732,Charlie,Smith,40.0,Cloud Tech-New York,active,2023-11-04,76167.46,charlie.smith@example.com,-7282709080,Good,False
+EMP1733,Bob,Garcia,25.0,DevOps-Texas,active,2023-06-25,114871.08,bob.garcia@example.com,-4415298216,Average,False
+EMP1734,Eva,Johnson,25.0,HR-Nevada,active,2021-09-16,81504.31,eva.johnson@example.com,-3929578670,Excellent,False
+EMP1735,David,Williams,,Admin-New York,pending,2022-12-07,102524.86,david.williams@example.com,-8153523735,Poor,False
+EMP1736,Charlie,Brown,25.0,Finance-Illinois,pending,2022-12-14,53043.74,charlie.brown@example.com,-507918157,Excellent,True
+EMP1737,Eva,Jones,30.0,DevOps-Illinois,inactive,2020-04-18,82547.26,eva.jones@example.com,-9988683451,Excellent,True
+EMP1738,Bob,Jones,40.0,DevOps-California,pending,2024-10-11,113900.81,bob.jones@example.com,-7346666169,Average,True
+EMP1739,Bob,Brown,25.0,HR-Nevada,inactive,2021-04-18,118585.5,bob.brown@example.com,-7158796473,Average,True
+EMP1740,Bob,Davis,35.0,Finance-Illinois,pending,2020-06-29,63049.22,bob.davis@example.com,-803149981,Poor,True
+EMP1741,Heidi,Miller,,DevOps-Texas,active,2021-05-21,114558.91,heidi.miller@example.com,-5080046357,Average,False
+EMP1742,Heidi,Johnson,40.0,DevOps-New York,active,2021-12-11,97901.79,heidi.johnson@example.com,-688285030,Average,True
+EMP1743,Eva,Jones,30.0,Sales-California,active,2023-07-05,68037.56,eva.jones@example.com,-7235137398,Average,False
+EMP1744,Alice,Williams,,HR-New York,active,2021-11-30,112802.27,alice.williams@example.com,-63140351,Excellent,False
+EMP1745,Bob,Johnson,40.0,Sales-Nevada,pending,2024-11-22,93786.72,bob.johnson@example.com,-6356022938,Poor,False
+EMP1746,David,Williams,,Admin-Florida,inactive,2023-05-24,73049.93,david.williams@example.com,-4694346065,Good,False
+EMP1747,David,Davis,30.0,Sales-Illinois,pending,2024-06-26,64161.72,david.davis@example.com,-6437490606,Excellent,True
+EMP1748,Charlie,Smith,40.0,Admin-Nevada,pending,2020-11-19,72224.73,charlie.smith@example.com,-2311127127,Average,False
+EMP1749,Bob,Johnson,30.0,HR-New York,pending,2020-03-01,103580.45,bob.johnson@example.com,-5246484493,Excellent,False
+EMP1750,Grace,Garcia,40.0,HR-Florida,pending,2024-08-09,112589.11,grace.garcia@example.com,-1163187327,Average,False
+EMP1751,Eva,Jones,30.0,Admin-Texas,active,2021-01-13,51833.88,eva.jones@example.com,-771130620,Average,True
+EMP1752,Eva,Johnson,,Sales-Illinois,active,2023-05-06,66252.78,eva.johnson@example.com,-1369572789,Excellent,True
+EMP1753,Frank,Johnson,25.0,DevOps-Florida,active,2022-10-25,109229.68,frank.johnson@example.com,-8335090253,Poor,True
+EMP1754,Frank,Johnson,30.0,Finance-Florida,inactive,2020-10-08,61465.05,frank.johnson@example.com,-2573066247,Average,False
+EMP1755,Grace,Miller,25.0,HR-Florida,active,2024-02-29,96993.74,grace.miller@example.com,-1323570712,Poor,False
+EMP1756,David,Johnson,25.0,Admin-Florida,pending,2022-09-30,98150.39,david.johnson@example.com,-9848228500,Good,True
+EMP1757,David,Williams,40.0,Finance-Texas,pending,2024-02-14,107703.0,david.williams@example.com,-1688092549,Average,False
+EMP1758,Grace,Smith,,DevOps-Illinois,pending,2023-01-03,86766.14,grace.smith@example.com,-2130609068,Poor,True
+EMP1759,Alice,Davis,,Cloud Tech-Florida,inactive,2024-08-20,111443.69,alice.davis@example.com,-1309810795,Poor,True
+EMP1760,David,Brown,,Sales-Florida,pending,2020-03-21,89039.07,david.brown@example.com,-4967379456,Good,False
+EMP1761,Alice,Johnson,30.0,HR-Florida,inactive,2024-12-16,71318.79,alice.johnson@example.com,-7278532425,Poor,False
+EMP1762,Heidi,Jones,30.0,Finance-California,pending,2020-04-21,98296.71,heidi.jones@example.com,-4250642075,Poor,False
+EMP1763,Heidi,Johnson,40.0,Cloud Tech-Nevada,pending,2020-08-19,62584.0,heidi.johnson@example.com,-8362536666,Good,False
+EMP1764,Charlie,Jones,40.0,Finance-California,inactive,2020-02-21,62521.5,charlie.jones@example.com,-7767555627,Average,True
+EMP1765,David,Williams,40.0,Cloud Tech-California,inactive,2023-11-17,95400.35,david.williams@example.com,-3333939577,Poor,True
+EMP1766,Charlie,Jones,25.0,Cloud Tech-Texas,pending,2022-07-09,94385.07,charlie.jones@example.com,-6543627186,Poor,True
+EMP1767,Grace,Garcia,,Sales-New York,inactive,2023-02-01,76642.49,grace.garcia@example.com,-4960335825,Poor,True
+EMP1768,Frank,Brown,,DevOps-New York,active,2024-11-14,60122.52,frank.brown@example.com,-8627036923,Excellent,True
+EMP1769,Alice,Smith,40.0,HR-California,pending,2024-04-23,117267.63,alice.smith@example.com,-9269326572,Good,False
+EMP1770,Charlie,Jones,25.0,Admin-New York,active,2023-06-29,,charlie.jones@example.com,-2759980110,Excellent,True
+EMP1771,Heidi,Jones,40.0,Sales-Texas,pending,2024-12-12,84542.68,heidi.jones@example.com,-5155322,Good,True
+EMP1772,Heidi,Smith,40.0,Finance-Florida,active,2023-05-16,92007.15,heidi.smith@example.com,-4159597751,Average,True
+EMP1773,Eva,Brown,,DevOps-Illinois,active,2020-04-10,62938.8,eva.brown@example.com,-4418222617,Average,False
+EMP1774,Frank,Johnson,25.0,Admin-Texas,pending,2023-03-29,108661.01,frank.johnson@example.com,-9628874311,Poor,False
+EMP1775,Bob,Jones,25.0,Cloud Tech-Florida,active,2020-11-26,97046.33,bob.jones@example.com,-7102676719,Good,False
+EMP1776,Charlie,Smith,40.0,DevOps-Illinois,inactive,2020-03-14,56518.84,charlie.smith@example.com,-9579927078,Average,False
+EMP1777,Frank,Garcia,40.0,Cloud Tech-Florida,pending,2020-05-12,70498.29,frank.garcia@example.com,-5515122945,Good,True
+EMP1778,Eva,Garcia,35.0,Sales-Florida,pending,2021-03-05,98708.06,eva.garcia@example.com,-2135415969,Average,True
+EMP1779,Bob,Williams,,DevOps-Nevada,pending,2020-06-28,83856.41,bob.williams@example.com,-9962543847,Excellent,False
+EMP1780,Eva,Smith,40.0,Sales-California,inactive,2022-12-12,90259.99,eva.smith@example.com,-752034475,Average,False
+EMP1781,Charlie,Williams,,Sales-Florida,pending,2024-02-02,94230.03,charlie.williams@example.com,-5047158028,Excellent,True
+EMP1782,Charlie,Garcia,,Admin-Nevada,inactive,2021-01-31,50110.66,charlie.garcia@example.com,-904637659,Average,True
+EMP1783,Bob,Brown,30.0,Sales-Florida,inactive,2020-04-03,73365.46,bob.brown@example.com,-4655866524,Poor,False
+EMP1784,David,Johnson,25.0,DevOps-New York,pending,2021-07-30,67809.23,david.johnson@example.com,-4837441714,Excellent,False
+EMP1785,Eva,Smith,,Sales-California,active,2020-08-21,98008.51,eva.smith@example.com,-8102131250,Average,False
+EMP1786,Alice,Davis,30.0,Admin-California,inactive,2023-10-09,83537.58,alice.davis@example.com,-2931100590,Poor,False
+EMP1787,Alice,Garcia,30.0,Finance-New York,pending,2022-08-01,112444.08,alice.garcia@example.com,-2975191022,Excellent,True
+EMP1788,Frank,Garcia,40.0,Finance-Nevada,active,2024-09-06,86475.13,frank.garcia@example.com,-1211063300,Poor,True
+EMP1789,Frank,Davis,,Sales-Texas,active,2023-03-28,97984.53,frank.davis@example.com,-6583737926,Good,True
+EMP1790,Frank,Miller,25.0,Admin-California,active,2021-11-25,118853.31,frank.miller@example.com,-4907280122,Good,False
+EMP1791,Charlie,Garcia,,Sales-Florida,active,2023-05-03,58179.12,charlie.garcia@example.com,-4289311324,Excellent,False
+EMP1792,Eva,Jones,35.0,DevOps-Texas,inactive,2022-04-27,56075.84,eva.jones@example.com,-3269496842,Average,True
+EMP1793,Frank,Brown,40.0,HR-New York,pending,2021-09-11,62250.89,frank.brown@example.com,-6453804420,Excellent,True
+EMP1794,Alice,Smith,30.0,Cloud Tech-Florida,pending,2020-02-21,105931.77,alice.smith@example.com,-175096169,Poor,True
+EMP1795,Charlie,Davis,30.0,HR-Florida,pending,2024-11-24,86653.96,charlie.davis@example.com,-1595919456,Average,True
+EMP1796,Charlie,Jones,25.0,Sales-Nevada,active,2021-02-24,100719.94,charlie.jones@example.com,-5757475832,Good,False
+EMP1797,Bob,Davis,25.0,HR-Texas,pending,2024-10-02,91600.13,bob.davis@example.com,-9205677566,Average,True
+EMP1798,Heidi,Smith,25.0,Cloud Tech-Illinois,pending,2024-03-06,71873.66,heidi.smith@example.com,-7722660255,Good,True
+EMP1799,Eva,Williams,30.0,HR-New York,active,2021-08-09,69365.47,eva.williams@example.com,-2650622922,Average,True
+EMP1800,Heidi,Smith,25.0,HR-New York,active,2021-07-14,58012.23,heidi.smith@example.com,-1067245306,Average,True
+EMP1801,Bob,Miller,30.0,Sales-California,pending,2021-10-14,68973.65,bob.miller@example.com,-6248433796,Average,True
+EMP1802,Eva,Smith,,Admin-New York,active,2021-09-29,92928.4,eva.smith@example.com,-6627051156,Poor,True
+EMP1803,Heidi,Smith,25.0,Admin-Texas,inactive,2023-10-15,53531.92,heidi.smith@example.com,-9423873669,Poor,True
+EMP1804,Bob,Miller,40.0,Finance-New York,pending,2023-05-05,112389.31,bob.miller@example.com,-4254969191,Excellent,False
+EMP1805,Heidi,Brown,,HR-California,inactive,2024-08-01,63870.3,heidi.brown@example.com,-8455259709,Excellent,False
+EMP1806,Bob,Garcia,40.0,Sales-New York,active,2024-07-22,106164.53,bob.garcia@example.com,-7563353573,Good,False
+EMP1807,Bob,Smith,40.0,HR-Nevada,pending,2023-12-25,103654.54,bob.smith@example.com,-8595325938,Poor,False
+EMP1808,David,Miller,30.0,Sales-California,inactive,2022-03-13,62834.72,david.miller@example.com,-9337970580,Good,True
+EMP1809,Frank,Jones,35.0,Finance-Florida,active,2020-05-13,83273.41,frank.jones@example.com,-6295187793,Excellent,False
+EMP1810,Heidi,Williams,30.0,HR-California,pending,2023-03-22,58917.58,heidi.williams@example.com,-1763425072,Good,False
+EMP1811,Bob,Williams,35.0,Sales-Nevada,active,2024-06-10,71148.27,bob.williams@example.com,-3055978244,Excellent,True
+EMP1812,Grace,Smith,30.0,Sales-New York,pending,2020-11-21,118172.42,grace.smith@example.com,-7598339913,Poor,True
+EMP1813,Frank,Brown,30.0,DevOps-Illinois,inactive,2024-05-25,118614.37,frank.brown@example.com,-388436603,Average,False
+EMP1814,Frank,Brown,,DevOps-New York,active,2023-09-19,96872.36,frank.brown@example.com,-4324006156,Poor,False
+EMP1815,Heidi,Jones,25.0,Sales-Illinois,inactive,2021-10-28,88856.14,heidi.jones@example.com,-2768297513,Good,True
+EMP1816,Charlie,Smith,35.0,Finance-Texas,pending,2020-08-10,97985.61,charlie.smith@example.com,-7439742924,Good,False
+EMP1817,Grace,Williams,35.0,Finance-Nevada,pending,2020-05-05,56337.31,grace.williams@example.com,-105875255,Poor,True
+EMP1818,Alice,Brown,30.0,DevOps-New York,inactive,2022-12-24,70405.23,alice.brown@example.com,-8065625903,Poor,True
+EMP1819,Heidi,Smith,30.0,Admin-Nevada,inactive,2021-09-05,89919.35,heidi.smith@example.com,-5990802710,Excellent,True
+EMP1820,Eva,Davis,40.0,DevOps-California,active,2023-04-08,50568.35,eva.davis@example.com,-2218231554,Good,True
+EMP1821,Grace,Brown,30.0,HR-Texas,inactive,2023-01-29,,grace.brown@example.com,-1651768085,Good,False
+EMP1822,Frank,Miller,25.0,HR-Texas,active,2022-06-03,99155.53,frank.miller@example.com,-6281372142,Poor,True
+EMP1823,Frank,Davis,40.0,Finance-Florida,inactive,2023-01-21,64785.13,frank.davis@example.com,-3080037002,Average,True
+EMP1824,Charlie,Garcia,30.0,Sales-Florida,inactive,2024-09-16,79206.48,charlie.garcia@example.com,-3228556607,Good,False
+EMP1825,Charlie,Brown,30.0,Cloud Tech-Texas,pending,2020-02-02,60079.71,charlie.brown@example.com,-4706810389,Average,True
+EMP1826,Grace,Williams,30.0,Cloud Tech-New York,pending,2024-07-08,79109.88,grace.williams@example.com,-3397051957,Poor,False
+EMP1827,Grace,Johnson,,Admin-Florida,pending,2022-05-18,88643.5,grace.johnson@example.com,-2632809447,Poor,False
+EMP1828,Frank,Davis,30.0,Admin-Florida,pending,2020-01-16,90455.7,frank.davis@example.com,-5862394534,Excellent,False
+EMP1829,David,Garcia,,HR-Florida,pending,2023-03-26,75687.9,david.garcia@example.com,-4614707985,Good,True
+EMP1830,Heidi,Jones,35.0,Cloud Tech-Illinois,inactive,2023-11-15,55604.42,heidi.jones@example.com,-3210613393,Average,False
+EMP1831,Eva,Jones,40.0,Sales-Texas,pending,2024-12-27,92704.94,eva.jones@example.com,-3945703942,Excellent,False
+EMP1832,Bob,Williams,,Sales-California,pending,2020-04-18,113250.97,bob.williams@example.com,-8040325375,Good,True
+EMP1833,Alice,Brown,40.0,Finance-Illinois,inactive,2023-03-21,101367.02,alice.brown@example.com,-5769277893,Excellent,False
+EMP1834,Eva,Smith,35.0,Admin-Texas,pending,2023-05-08,102459.77,eva.smith@example.com,-3191009003,Poor,False
+EMP1835,Eva,Brown,25.0,DevOps-Florida,pending,2020-12-12,90100.2,eva.brown@example.com,-476921052,Good,False
+EMP1836,Eva,Williams,,Cloud Tech-California,inactive,2020-06-17,58877.49,eva.williams@example.com,-3651460400,Excellent,False
+EMP1837,Eva,Jones,35.0,Admin-Illinois,inactive,2021-07-17,,eva.jones@example.com,-4247310719,Excellent,False
+EMP1838,Bob,Brown,,Admin-Illinois,pending,2020-11-05,96140.89,bob.brown@example.com,-1137984408,Average,True
+EMP1839,Charlie,Jones,35.0,DevOps-New York,inactive,2021-01-05,105956.04,charlie.jones@example.com,-7123166006,Excellent,False
+EMP1840,Frank,Davis,25.0,Admin-Illinois,active,2024-09-11,84716.38,frank.davis@example.com,-6762090143,Good,False
+EMP1841,Grace,Garcia,30.0,DevOps-Florida,pending,2023-07-29,61709.83,grace.garcia@example.com,-7340433699,Good,True
+EMP1842,Frank,Smith,25.0,DevOps-California,active,2020-04-17,61732.03,frank.smith@example.com,-9687304518,Average,True
+EMP1843,Eva,Davis,40.0,DevOps-Illinois,active,2022-02-16,97845.7,eva.davis@example.com,-5778255881,Good,True
+EMP1844,Eva,Jones,30.0,Sales-Florida,active,2021-08-14,114905.58,eva.jones@example.com,-5562965753,Poor,False
+EMP1845,Frank,Jones,,DevOps-Texas,active,2022-12-24,94619.69,frank.jones@example.com,-2786561941,Good,True
+EMP1846,Grace,Johnson,,DevOps-California,inactive,2021-07-07,68696.15,grace.johnson@example.com,-5577820581,Good,False
+EMP1847,Grace,Johnson,40.0,DevOps-Nevada,active,2024-02-12,97032.29,grace.johnson@example.com,-9582923615,Excellent,False
+EMP1848,Frank,Davis,30.0,HR-Illinois,active,2023-10-09,50593.33,frank.davis@example.com,-1880819047,Excellent,True
+EMP1849,Grace,Miller,25.0,Sales-Texas,pending,2022-07-02,74606.15,grace.miller@example.com,-2357155867,Good,True
+EMP1850,Eva,Davis,30.0,Cloud Tech-Texas,pending,2020-07-07,53981.73,eva.davis@example.com,-6395613722,Average,False
+EMP1851,David,Johnson,,DevOps-Texas,pending,2020-09-02,56047.05,david.johnson@example.com,-817214363,Excellent,True
+EMP1852,Grace,Jones,,Admin-Texas,pending,2021-01-12,67733.5,grace.jones@example.com,-3813000412,Average,False
+EMP1853,Bob,Williams,40.0,HR-Florida,pending,2023-09-29,103891.64,bob.williams@example.com,-2114716559,Good,True
+EMP1854,Charlie,Davis,25.0,HR-Texas,inactive,2022-03-06,73285.83,charlie.davis@example.com,-9456534698,Good,True
+EMP1855,Eva,Jones,30.0,Finance-Texas,inactive,2021-02-14,92721.13,eva.jones@example.com,-7990707549,Poor,True
+EMP1856,Heidi,Williams,25.0,Admin-Illinois,inactive,2021-03-23,92977.64,heidi.williams@example.com,-4768169956,Excellent,False
+EMP1857,Heidi,Williams,35.0,Cloud Tech-Texas,active,2020-05-24,89994.12,heidi.williams@example.com,-607174810,Good,True
+EMP1858,Heidi,Johnson,25.0,Finance-New York,pending,2023-08-04,50060.73,heidi.johnson@example.com,-3176539704,Poor,False
+EMP1859,Grace,Davis,35.0,Admin-Nevada,inactive,2022-03-12,90224.82,grace.davis@example.com,-4873961028,Excellent,False
+EMP1860,Heidi,Brown,40.0,Finance-Florida,pending,2024-05-18,106859.3,heidi.brown@example.com,-871827495,Good,False
+EMP1861,David,Smith,25.0,Finance-Nevada,inactive,2020-09-05,89707.07,david.smith@example.com,-8049187273,Good,False
+EMP1862,Frank,Johnson,35.0,DevOps-California,inactive,2020-04-23,94259.08,frank.johnson@example.com,-2049561212,Excellent,True
+EMP1863,Bob,Johnson,35.0,Sales-California,active,2024-09-18,82174.75,bob.johnson@example.com,-7730626041,Excellent,False
+EMP1864,David,Brown,30.0,Sales-Texas,inactive,2023-09-15,63370.22,david.brown@example.com,-3597371121,Excellent,False
+EMP1865,Bob,Smith,35.0,Finance-Texas,pending,2022-06-15,101472.69,bob.smith@example.com,-2990775607,Good,True
+EMP1866,David,Jones,25.0,DevOps-Illinois,active,2022-09-28,77213.73,david.jones@example.com,-5816704685,Good,False
+EMP1867,Eva,Miller,40.0,Sales-Florida,active,2020-03-16,73749.96,eva.miller@example.com,-1114576831,Poor,True
+EMP1868,Alice,Davis,40.0,Cloud Tech-New York,pending,2023-09-28,86618.37,alice.davis@example.com,-1021923784,Average,False
+EMP1869,Charlie,Miller,,Admin-Texas,active,2024-02-15,59911.33,charlie.miller@example.com,-8471296179,Excellent,True
+EMP1870,Heidi,Jones,,Cloud Tech-New York,pending,2023-08-21,59137.64,heidi.jones@example.com,-3324260507,Good,False
+EMP1871,Alice,Garcia,35.0,Cloud Tech-Florida,pending,2020-12-15,108474.65,alice.garcia@example.com,-184980424,Good,True
+EMP1872,Bob,Johnson,25.0,Finance-Illinois,pending,2021-03-27,54417.71,bob.johnson@example.com,-3733777311,Excellent,False
+EMP1873,Frank,Smith,40.0,HR-Texas,pending,2023-03-25,88211.94,frank.smith@example.com,-6881228216,Average,False
+EMP1874,David,Johnson,25.0,Sales-New York,inactive,2020-05-09,58452.18,david.johnson@example.com,-8192365345,Excellent,True
+EMP1875,Grace,Williams,30.0,DevOps-California,pending,2020-12-03,80706.28,grace.williams@example.com,-605603566,Average,True
+EMP1876,Alice,Johnson,30.0,Cloud Tech-Nevada,pending,2022-02-09,,alice.johnson@example.com,-9327986238,Good,True
+EMP1877,Heidi,Johnson,25.0,Cloud Tech-Texas,active,2020-07-01,99471.89,heidi.johnson@example.com,-8471690617,Average,True
+EMP1878,Eva,Jones,40.0,DevOps-Florida,pending,2020-09-16,64431.22,eva.jones@example.com,-1205464753,Poor,False
+EMP1879,Heidi,Jones,40.0,Admin-New York,pending,2023-11-17,52633.48,heidi.jones@example.com,-8954787697,Good,False
+EMP1880,Heidi,Jones,,Cloud Tech-Nevada,inactive,2021-12-13,79315.01,heidi.jones@example.com,-9992751757,Poor,True
+EMP1881,David,Miller,25.0,Sales-Texas,pending,2022-01-11,110391.17,david.miller@example.com,-8914444982,Excellent,False
+EMP1882,David,Williams,40.0,DevOps-Nevada,active,2021-07-20,53714.83,david.williams@example.com,-5539354357,Excellent,True
+EMP1883,Charlie,Garcia,40.0,Finance-New York,active,2023-10-04,114587.11,charlie.garcia@example.com,-6449639242,Excellent,True
+EMP1884,Frank,Garcia,35.0,Admin-Florida,inactive,2021-11-15,93177.35,frank.garcia@example.com,-5885379820,Average,False
+EMP1885,Heidi,Jones,25.0,Cloud Tech-Nevada,active,2023-01-05,62312.13,heidi.jones@example.com,-4339527535,Good,False
+EMP1886,Heidi,Smith,,Cloud Tech-Texas,active,2024-01-17,81137.46,heidi.smith@example.com,-7497852490,Excellent,False
+EMP1887,Grace,Miller,30.0,DevOps-Nevada,inactive,2021-04-16,104528.27,grace.miller@example.com,-4168601346,Excellent,False
+EMP1888,Bob,Brown,30.0,DevOps-Florida,active,2022-02-08,112395.56,bob.brown@example.com,-7894896339,Good,False
+EMP1889,Heidi,Smith,25.0,Finance-New York,active,2023-06-02,81849.36,heidi.smith@example.com,-6791766511,Excellent,False
+EMP1890,Charlie,Davis,40.0,DevOps-New York,pending,2022-01-04,118288.91,charlie.davis@example.com,-2150014187,Poor,False
+EMP1891,Charlie,Davis,25.0,DevOps-Illinois,active,2021-07-28,59555.1,charlie.davis@example.com,-4216309000,Good,True
+EMP1892,Heidi,Smith,40.0,Admin-California,active,2024-12-20,70661.31,heidi.smith@example.com,-5944633398,Good,True
+EMP1893,Charlie,Jones,,Sales-New York,active,2022-04-23,109988.16,charlie.jones@example.com,-9485320894,Good,True
+EMP1894,David,Brown,,Finance-Florida,inactive,2020-01-30,101101.24,david.brown@example.com,-3263890218,Poor,True
+EMP1895,David,Brown,30.0,HR-Florida,pending,2021-03-31,112427.58,david.brown@example.com,-9471136336,Good,True
+EMP1896,Charlie,Miller,,Cloud Tech-Florida,active,2020-03-23,119389.15,charlie.miller@example.com,-9223410345,Poor,False
+EMP1897,Alice,Brown,40.0,Sales-Florida,inactive,2024-07-16,105861.23,alice.brown@example.com,-9967331166,Good,True
+EMP1898,Heidi,Davis,40.0,Admin-Texas,pending,2024-03-22,50869.61,heidi.davis@example.com,-7269608436,Average,True
+EMP1899,David,Williams,30.0,HR-California,active,2023-08-19,,david.williams@example.com,-6855078966,Excellent,True
+EMP1900,Eva,Jones,30.0,DevOps-Florida,pending,2024-03-10,90856.21,eva.jones@example.com,-9352196262,Average,True
+EMP1901,Heidi,Brown,30.0,DevOps-Florida,active,2024-06-05,111008.63,heidi.brown@example.com,-3556434368,Excellent,True
+EMP1902,Alice,Miller,25.0,Finance-Nevada,inactive,2022-12-23,52289.99,alice.miller@example.com,-7093170694,Poor,True
+EMP1903,Eva,Davis,,Sales-Illinois,active,2024-06-01,97926.56,eva.davis@example.com,-5607676163,Average,True
+EMP1904,Frank,Williams,25.0,Sales-Nevada,inactive,2024-12-23,53609.38,frank.williams@example.com,-5345472238,Good,False
+EMP1905,Heidi,Johnson,,Cloud Tech-California,inactive,2020-12-24,95372.09,heidi.johnson@example.com,-8983065030,Excellent,False
+EMP1906,David,Johnson,30.0,HR-New York,pending,2020-08-20,95432.69,david.johnson@example.com,-2198041846,Excellent,True
+EMP1907,David,Williams,30.0,HR-California,inactive,2022-10-28,97615.87,david.williams@example.com,-2426423641,Average,False
+EMP1908,Bob,Davis,35.0,HR-Florida,inactive,2022-10-23,86867.78,bob.davis@example.com,-8131909247,Poor,False
+EMP1909,Eva,Miller,40.0,Sales-California,pending,2023-11-20,106615.71,eva.miller@example.com,-7623039110,Average,False
+EMP1910,Bob,Williams,30.0,Finance-Texas,active,2022-03-11,112856.21,bob.williams@example.com,-4281785227,Poor,False
+EMP1911,Bob,Jones,25.0,Admin-California,active,2023-11-28,60356.78,bob.jones@example.com,-2305248087,Poor,True
+EMP1912,David,Jones,,DevOps-Texas,inactive,2022-05-03,117870.22,david.jones@example.com,-622072238,Excellent,False
+EMP1913,Charlie,Johnson,40.0,HR-Florida,inactive,2024-02-19,95127.91,charlie.johnson@example.com,-5947372131,Average,False
+EMP1914,Bob,Brown,25.0,Admin-Illinois,pending,2021-11-18,78818.42,bob.brown@example.com,-9016204786,Average,False
+EMP1915,Frank,Miller,40.0,Sales-Nevada,pending,2022-12-21,108933.55,frank.miller@example.com,-6886878598,Poor,True
+EMP1916,Eva,Johnson,,Admin-California,active,2024-06-04,68200.52,eva.johnson@example.com,-6486287202,Average,True
+EMP1917,Eva,Brown,25.0,Admin-California,inactive,2022-07-22,116934.97,eva.brown@example.com,-1954196663,Good,True
+EMP1918,Charlie,Brown,,HR-New York,active,2024-09-14,99567.78,charlie.brown@example.com,-5057303626,Good,True
+EMP1919,Charlie,Garcia,30.0,Admin-Texas,active,2021-10-10,90216.76,charlie.garcia@example.com,-9246320373,Average,True
+EMP1920,Frank,Jones,30.0,Admin-Illinois,pending,2020-03-12,96588.73,frank.jones@example.com,-7677537259,Average,True
+EMP1921,Charlie,Davis,35.0,Finance-Illinois,active,2022-12-28,71109.18,charlie.davis@example.com,-3214505765,Poor,True
+EMP1922,Grace,Smith,40.0,Admin-Florida,inactive,2020-11-15,50300.6,grace.smith@example.com,-1945887070,Good,False
+EMP1923,Frank,Davis,35.0,Finance-California,pending,2023-09-27,60295.84,frank.davis@example.com,-5534820127,Good,False
+EMP1924,Heidi,Smith,35.0,DevOps-Texas,pending,2022-09-07,113012.21,heidi.smith@example.com,-4008385075,Excellent,False
+EMP1925,Bob,Williams,35.0,Cloud Tech-Florida,pending,2024-09-18,65425.54,bob.williams@example.com,-5975954507,Poor,True
+EMP1926,Frank,Jones,25.0,Sales-Nevada,active,2023-04-09,86850.37,frank.jones@example.com,-9177680897,Excellent,True
+EMP1927,Eva,Brown,30.0,Cloud Tech-Texas,pending,2024-10-05,81182.07,eva.brown@example.com,-1265742230,Good,True
+EMP1928,Bob,Miller,,Finance-New York,inactive,2021-10-12,92222.03,bob.miller@example.com,-9646300401,Poor,True
+EMP1929,Alice,Smith,35.0,Finance-New York,pending,2024-10-14,79934.83,alice.smith@example.com,-3693626893,Average,True
+EMP1930,Alice,Davis,35.0,HR-California,inactive,2022-07-01,111201.12,alice.davis@example.com,-3012047136,Poor,False
+EMP1931,Heidi,Brown,40.0,Finance-California,active,2024-07-08,100960.05,heidi.brown@example.com,-2711759573,Average,False
+EMP1932,Grace,Smith,30.0,Sales-Illinois,active,2020-10-21,64544.87,grace.smith@example.com,-9885582983,Average,True
+EMP1933,Frank,Smith,25.0,Sales-Florida,active,2020-01-14,78662.24,frank.smith@example.com,-9330674583,Poor,True
+EMP1934,Grace,Garcia,30.0,Sales-Florida,pending,2023-03-09,102867.06,grace.garcia@example.com,-7609441282,Average,True
+EMP1935,Charlie,Smith,40.0,HR-Illinois,inactive,2020-03-27,107595.95,charlie.smith@example.com,-3372188565,Excellent,True
+EMP1936,Eva,Miller,40.0,Sales-Nevada,inactive,2021-04-04,,eva.miller@example.com,-6954132970,Good,False
+EMP1937,Eva,Jones,35.0,DevOps-Nevada,inactive,2020-09-11,95766.91,eva.jones@example.com,-5066626704,Average,True
+EMP1938,Grace,Miller,30.0,Finance-Nevada,pending,2021-05-16,51990.98,grace.miller@example.com,-5143776935,Excellent,True
+EMP1939,Heidi,Johnson,25.0,Sales-Nevada,inactive,2023-04-05,83634.01,heidi.johnson@example.com,-6343925294,Average,True
+EMP1940,Eva,Brown,40.0,DevOps-Texas,inactive,2022-11-15,,eva.brown@example.com,-9611110285,Good,True
+EMP1941,Eva,Jones,30.0,Sales-Texas,active,2021-10-16,82273.08,eva.jones@example.com,-7120072023,Excellent,False
+EMP1942,Frank,Garcia,30.0,Cloud Tech-California,inactive,2022-05-09,94537.3,frank.garcia@example.com,-5591024509,Good,True
+EMP1943,Alice,Jones,35.0,HR-Illinois,pending,2020-06-06,85970.65,alice.jones@example.com,-9109032670,Good,True
+EMP1944,Charlie,Jones,25.0,Sales-New York,pending,2021-10-22,111071.02,charlie.jones@example.com,-4949819420,Excellent,False
+EMP1945,Eva,Davis,35.0,DevOps-Nevada,pending,2022-01-12,56708.34,eva.davis@example.com,-7942817933,Excellent,False
+EMP1946,Charlie,Jones,25.0,Admin-Illinois,inactive,2022-02-02,104516.55,charlie.jones@example.com,-652775843,Excellent,False
+EMP1947,Charlie,Garcia,25.0,Admin-New York,pending,2021-03-28,108210.15,charlie.garcia@example.com,-6634533721,Poor,True
+EMP1948,Bob,Miller,40.0,Finance-Texas,active,2024-08-03,,bob.miller@example.com,-109121721,Excellent,True
+EMP1949,Frank,Jones,35.0,DevOps-California,active,2024-07-31,80935.65,frank.jones@example.com,-1455937660,Excellent,False
+EMP1950,Frank,Williams,30.0,DevOps-California,active,2024-03-04,107020.19,frank.williams@example.com,-8943705262,Excellent,False
+EMP1951,Charlie,Brown,30.0,HR-New York,active,2020-09-23,118677.67,charlie.brown@example.com,-5100462775,Excellent,False
+EMP1952,Bob,Jones,25.0,Cloud Tech-Florida,inactive,2020-03-28,63744.57,bob.jones@example.com,-5725659201,Average,False
+EMP1953,Alice,Brown,40.0,Cloud Tech-California,active,2020-05-15,,alice.brown@example.com,-4617520237,Poor,False
+EMP1954,Bob,Williams,25.0,Sales-New York,pending,2021-02-13,62934.73,bob.williams@example.com,-9743260054,Good,False
+EMP1955,Bob,Williams,30.0,DevOps-California,pending,2021-12-13,74654.23,bob.williams@example.com,-9550178331,Excellent,True
+EMP1956,David,Brown,,Sales-Texas,active,2024-08-05,,david.brown@example.com,-5848689992,Average,True
+EMP1957,David,Smith,30.0,HR-New York,pending,2020-01-09,118150.59,david.smith@example.com,-6079848703,Average,True
+EMP1958,David,Johnson,,DevOps-Florida,inactive,2023-11-30,91256.64,david.johnson@example.com,-5069176798,Average,False
+EMP1959,Bob,Davis,30.0,HR-Florida,inactive,2021-03-14,85997.57,bob.davis@example.com,-3593744038,Good,False
+EMP1960,Frank,Smith,25.0,Finance-Texas,pending,2020-10-05,84707.12,frank.smith@example.com,-4640830372,Excellent,False
+EMP1961,Eva,Smith,,DevOps-Texas,active,2021-11-02,84559.9,eva.smith@example.com,-6060148859,Poor,False
+EMP1962,Heidi,Miller,,DevOps-California,pending,2024-09-18,81076.91,heidi.miller@example.com,-8490793883,Poor,False
+EMP1963,Eva,Davis,40.0,Admin-Texas,inactive,2023-10-22,,eva.davis@example.com,-1368528305,Average,False
+EMP1964,Heidi,Davis,25.0,Finance-Florida,pending,2023-09-10,97356.31,heidi.davis@example.com,-1537012423,Good,True
+EMP1965,Grace,Smith,40.0,DevOps-Illinois,active,2024-02-27,114770.32,grace.smith@example.com,-4626325143,Good,True
+EMP1966,Bob,Jones,35.0,Admin-California,active,2023-05-03,109082.07,bob.jones@example.com,-8811210313,Good,False
+EMP1967,David,Miller,40.0,DevOps-Florida,inactive,2024-04-15,99944.57,david.miller@example.com,-2175188780,Poor,True
+EMP1968,Eva,Miller,40.0,HR-Florida,pending,2023-05-20,116509.72,eva.miller@example.com,-7941515262,Average,False
+EMP1969,Eva,Williams,30.0,Finance-Texas,active,2021-05-28,84253.9,eva.williams@example.com,-8409112251,Excellent,True
+EMP1970,Charlie,Garcia,25.0,Cloud Tech-Nevada,active,2024-08-27,54776.01,charlie.garcia@example.com,-8837505660,Poor,False
+EMP1971,Charlie,Davis,40.0,Sales-Nevada,inactive,2020-11-08,71192.68,charlie.davis@example.com,-8632397912,Average,False
+EMP1972,Bob,Smith,,Finance-Florida,active,2021-08-24,96346.53,bob.smith@example.com,-7876553006,Average,True
+EMP1973,Eva,Williams,,HR-Illinois,pending,2020-02-06,116680.63,eva.williams@example.com,-3095055604,Excellent,True
+EMP1974,Grace,Brown,25.0,Finance-Florida,inactive,2024-10-12,76343.56,grace.brown@example.com,-7121988191,Excellent,False
+EMP1975,Alice,Johnson,30.0,Sales-Nevada,inactive,2024-12-16,99424.14,alice.johnson@example.com,-7788519052,Excellent,False
+EMP1976,Charlie,Garcia,35.0,DevOps-Florida,inactive,2024-04-13,57656.74,charlie.garcia@example.com,-4864010423,Good,True
+EMP1977,Heidi,Garcia,40.0,Sales-New York,pending,2020-04-24,77396.94,heidi.garcia@example.com,-6245618516,Excellent,True
+EMP1978,Grace,Garcia,,DevOps-California,inactive,2021-10-18,54299.68,grace.garcia@example.com,-4460045211,Average,False
+EMP1979,Charlie,Miller,35.0,HR-Nevada,pending,2020-02-25,103563.58,charlie.miller@example.com,-8991511454,Excellent,True
+EMP1980,Grace,Brown,25.0,Finance-California,inactive,2022-04-23,74588.85,grace.brown@example.com,-1293913043,Average,False
+EMP1981,David,Garcia,30.0,DevOps-California,pending,2020-06-22,113727.23,david.garcia@example.com,-8818984840,Poor,False
+EMP1982,Eva,Brown,25.0,HR-New York,active,2023-01-07,72828.18,eva.brown@example.com,-6046154020,Good,False
+EMP1983,Grace,Jones,,Sales-Florida,inactive,2020-02-11,98717.09,grace.jones@example.com,-1901707567,Poor,False
+EMP1984,Frank,Garcia,40.0,Sales-Florida,inactive,2023-03-18,56840.8,frank.garcia@example.com,-1429831521,Poor,True
+EMP1985,David,Johnson,35.0,Finance-Illinois,pending,2021-11-26,61663.91,david.johnson@example.com,-9107322835,Average,True
+EMP1986,Grace,Brown,30.0,Finance-Nevada,active,2024-09-17,109523.4,grace.brown@example.com,-849378305,Poor,True
+EMP1987,Eva,Brown,25.0,HR-Illinois,inactive,2024-07-05,65812.02,eva.brown@example.com,-3963845268,Average,True
+EMP1988,Bob,Johnson,,Cloud Tech-Illinois,inactive,2021-07-13,54708.88,bob.johnson@example.com,-6944391648,Excellent,True
+EMP1989,Heidi,Garcia,40.0,Admin-California,active,2023-08-27,107661.73,heidi.garcia@example.com,-7016934291,Excellent,True
+EMP1990,Eva,Johnson,40.0,DevOps-Illinois,inactive,2021-02-13,79002.0,eva.johnson@example.com,-9132033015,Average,True
+EMP1991,Heidi,Brown,,Admin-Texas,pending,2023-12-11,86135.69,heidi.brown@example.com,-2341903105,Excellent,False
+EMP1992,Heidi,Johnson,30.0,DevOps-Nevada,inactive,2021-07-02,115601.4,heidi.johnson@example.com,-1537221555,Good,True
+EMP1993,Grace,Brown,,DevOps-Nevada,active,2022-12-05,64045.36,grace.brown@example.com,-6847323652,Poor,True
+EMP1994,David,Brown,30.0,DevOps-Nevada,inactive,2024-09-24,80477.21,david.brown@example.com,-3774604066,Good,False
+EMP1995,Bob,Jones,30.0,Finance-California,inactive,2023-08-16,61240.9,bob.jones@example.com,-2007843613,Poor,True
+EMP1996,David,Smith,40.0,Admin-Texas,active,2021-01-28,51939.29,david.smith@example.com,-2442607818,Excellent,True
+EMP1997,Eva,Brown,40.0,Finance-Illinois,inactive,2022-05-14,95284.54,eva.brown@example.com,-7543734763,Good,False
+EMP1998,Charlie,Garcia,35.0,Admin-Texas,inactive,2024-06-05,106247.67,charlie.garcia@example.com,-2737203762,Excellent,True
+EMP1999,Charlie,Williams,25.0,DevOps-Florida,active,2020-04-23,110170.88,charlie.williams@example.com,-8821458413,Poor,True
+EMP2000,Charlie,Miller,25.0,HR-Nevada,pending,2024-06-10,52615.44,charlie.miller@example.com,-8460191343,Average,True
+EMP2001,Eva,Davis,30.0,DevOps-Illinois,inactive,2020-04-18,82547.26,eva.davis@example.com,-3899827801,Average,False
+EMP2002,Bob,Smith,35.0,Finance-Illinois,pending,2020-06-29,63049.22,bob.smith@example.com,-586950731,Good,True
+EMP2003,Frank,Smith,35.0,HR-California,pending,2023-02-15,115229.12,frank.smith@example.com,-1464493698,Excellent,True
+EMP2004,Grace,Smith,25.0,DevOps-Illinois,pending,2023-06-15,60687.63,grace.smith@example.com,-9516793349,Excellent,False
+EMP2005,Frank,Jones,30.0,Finance-Illinois,inactive,2022-03-19,67492.73,frank.jones@example.com,-5573857367,Good,True
+EMP2006,Grace,Brown,,HR-Illinois,inactive,2023-10-25,77821.79,grace.brown@example.com,-119236036,Average,False
+EMP2007,Charlie,Jones,35.0,DevOps-Texas,active,2022-07-14,69146.95,charlie.jones@example.com,-6811872332,Poor,False
+EMP2008,Grace,Brown,35.0,Admin-Nevada,inactive,2022-03-12,90224.82,grace.brown@example.com,-5104096148,Good,True
+EMP2009,David,Garcia,,Finance-Illinois,pending,2024-06-11,62603.98,david.garcia@example.com,-7315391148,Poor,False
+EMP2010,Bob,Jones,35.0,Sales-Nevada,active,2024-06-10,71148.27,bob.jones@example.com,-8307482072,Average,False
+EMP2011,David,Jones,40.0,Admin-California,inactive,2022-09-21,52031.74,david.jones@example.com,-6511893939,Excellent,True
+EMP2012,Grace,Miller,35.0,DevOps-Florida,inactive,2023-04-15,,grace.miller@example.com,-6557820189,Average,False
+EMP2013,Eva,Williams,,HR-Illinois,pending,2020-02-06,116680.63,eva.williams@example.com,-4322302332,Good,False
+EMP2014,Grace,Jones,30.0,Finance-Nevada,pending,2021-05-16,51990.98,grace.jones@example.com,-2470739200,Excellent,True
+EMP2015,David,Miller,30.0,HR-California,active,2023-08-19,,david.miller@example.com,-3546212759,Good,True
+EMP2016,David,Johnson,30.0,Cloud Tech-Texas,inactive,2021-11-07,100215.06,david.johnson@example.com,-2508261122,Good,True
+EMP2017,Charlie,Williams,40.0,Finance-New York,active,2023-10-04,114587.11,charlie.williams@example.com,-1261632487,Average,False
+EMP2018,Alice,Garcia,30.0,HR-Florida,inactive,2024-12-16,71318.79,alice.garcia@example.com,-8995729892,Good,True
+EMP2019,Heidi,Jones,30.0,DevOps-Illinois,pending,2021-02-22,77764.24,heidi.jones@example.com,-7629745492,Average,False
